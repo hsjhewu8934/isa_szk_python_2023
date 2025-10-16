@@ -9,8 +9,8 @@ print(liczby[4:8])
 
 
 # Opcja nr 1
-# liczby.reverse()
-# print(liczby)
+nowa_zmienna = liczby.reverse()
+print(liczby)
 
 # Opcja poręczna
-print(liczby[::-1])
+#print(liczby[::-1])

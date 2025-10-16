@@ -21,17 +21,21 @@ print(numbers)
 
 numbers2 = [100, 8, 1]
 
-print(sorted(numbers2))
+# print(sorted(numbers2))
 
 
-print(list(reversed(numbers2)))
+# print(list(reversed(numbers2)))
 
 numbers.extend(numbers2)
 print(numbers)
 
 numbers.insert(1, "nowy_elemnt")
-print(numbers)
+# print(numbers)
 
-print(numbers.count(1))
+# print(numbers.count(1))
 
-print(numbers.index("nowy_elemnt"))
+# print(numbers.index("nowy_elemnt"))
+
+pilkarze["Robert"]
+
+pilkarze.get("Robert")
