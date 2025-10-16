@@ -31,16 +31,21 @@ def przywitaj(imie, greeting="Hello"):
 
 
 
-def append_to_list(value, my_list=None):
-    if my_list is None:
-        my_list = []
+def append_to_list_zle(value, my_list=[]):
     my_list.append(value)
     return my_list
 
 
-print(append_to_list("Patryk"))
+print(append_to_list_zle("Patryk"))
 
-print(append_to_list(1.09127891))
+print(append_to_list_zle(1.09127891))
 
 
-print(append_to_list([1, 2, 4]))
+print(append_to_list_zle([1, 2, 4]))
+
+
+def append_to_list_dobre(value, my_list=None):
+    if my_list is None:
+        my_list = []
+    my_list.append(value)
+    return my_list
