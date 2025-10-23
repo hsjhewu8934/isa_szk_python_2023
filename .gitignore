@@ -1,1 +1,11 @@
 .DS_Store
+# Ignore vim files:
+*~
+*.swo
+*.swp
+
+#python
+__pycache__/
+*.pyc
+.venv/
+
