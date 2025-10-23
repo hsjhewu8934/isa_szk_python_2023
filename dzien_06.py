@@ -70,8 +70,28 @@ users = [
 print(users)
 
 def filter_active_adults(users: list[dict]) -> list[str]:
-    return list(filter(lambda x[name]: x["age"]>=18 and x["active"],users))
+    dd = list(filter(lambda x: x["age"]>=18 and x["active"],users))
+    return ([ x["name"] for x in dd ])
 
-filter_active_adults(users)
+#print(filter_active_adults(users))
+
+import math
+import random as rd
+
+print(math.sqrt(64))
+print(math.sin(math.radians(90)))
+print(math.pi)
+print(round(math.pi,2))
+
+tt = round(rd.random()*6,0)
+print(tt)
+if tt == 6:
+    print("Gratulacje,wygrales")
+
+zz = rd.randint(1,6)
+if zz == 6:
+    print("Gratulacje")
+
+#help(math)
 print('----------------------END DZINE 6 -------------------')
 
