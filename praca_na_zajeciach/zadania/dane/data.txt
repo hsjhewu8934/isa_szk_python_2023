@@ -1,0 +1,5 @@
+Python to język, który uwielbiają programiści.
+Jest prosty, czytelny i bardzo wszechstronny.
+Można w nim tworzyć aplikacje webowe, gry, analizy danych.
+Świetnie nadaje się też do nauki podstaw programowania.
+Witaj w świecie Pythona!
