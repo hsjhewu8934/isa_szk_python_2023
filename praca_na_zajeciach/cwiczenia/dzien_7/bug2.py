@@ -3,16 +3,12 @@ from typing import Iterable, Dict
 Order = Dict[str, float]
 
 def compute_average_price(orders: Iterable[Order], min_qty: int) -> float:
-    # wybieramy zamówienia o qty >= min_qty
     items = filter(lambda o: o["qty"] >= min_qty, orders)
 
-    # (1) sumujemy wartość
     total_value = sum(o["price"] * o["qty"] for o in items)
 
-    # (2) liczymy ile ich jest
     count = sum(1 for _ in items)
 
-    # (3) wyliczamy średnią
     return total_value / count
 
 def main():
