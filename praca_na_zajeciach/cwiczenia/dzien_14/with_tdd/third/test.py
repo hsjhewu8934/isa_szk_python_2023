@@ -1,6 +1,6 @@
 # KROK 4 — TEST INTEGRACYJNY wymusza parse_orders()
 
-from impl import parse_orders
+from implementation import parse_orders
 
 
 def test_parse_orders_czyta_csv(tmp_path):
