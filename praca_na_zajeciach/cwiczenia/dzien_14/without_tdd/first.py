@@ -41,3 +41,5 @@ def parse_orders(path: str) -> dict:
 # - Nie ma żadnej klasy.
 # - Nie ma oddzielenia logiki od I/O.
 # - Nie ma testów — liczę, że "zadziała".
+
+parse_orders("iSA-pythonpodstawy4-ErgoHestia/praca_na_zajeciach/cwiczenia/dzien_14/orders.csv")
