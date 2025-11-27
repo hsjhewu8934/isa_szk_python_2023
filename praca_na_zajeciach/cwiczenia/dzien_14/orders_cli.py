@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Simple CLI for parsing orders."""
 
-# from without_tdd.first import parse_orders
 from without_tdd.second import parse_orders
+# from without_tdd.second import parse_orders
 
 def main():
     """Main CLI loop."""
@@ -18,7 +18,7 @@ def main():
         
         if choice == "1":
             try:
-                results = parse_orders("iSA-pythonpodstawy4-ErgoHestia/praca_na_zajeciach/cwiczenia/dzien_14/orders.csv")
+                results = parse_orders("/home/teamsharq/isa/iSA-pythonpodstawy4-ErgoHestia/praca_na_zajeciach/cwiczenia/dzien_14/orders.csv")
                 print(f"\nOrders: {results['total_orders']}")
                 print(f"Total: {results['total_value']:.2f} {results['currency']}")
                 print(f"Average: {results['avg_order']:.2f} {results['currency']}")
@@ -27,7 +27,7 @@ def main():
                 
         elif choice == "2":
             try:
-                results = parse_orders("iSA-pythonpodstawy4-ErgoHestia/praca_na_zajeciach/cwiczenia/dzien_14/orders_small.csv")
+                results = parse_orders("/home/teamsharq/isa/iSA-pythonpodstawy4-ErgoHestia/praca_na_zajeciach/cwiczenia/dzien_14/orders_small.csv")
                 print(f"\nOrders: {results['total_orders']}")
                 print(f"Total: {results['total_value']:.2f} {results['currency']}")
                 print(f"Average: {results['avg_order']:.2f} {results['currency']}")
